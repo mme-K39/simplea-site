@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SIMPLÉA – Bien-être simple et réaliste</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', Arial, sans-serif;
+      background: #F7F5F0;
+      color: #333333;
+      line-height: 1.7;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background: #F7F5F0;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+      z-index: 10;
+    }
+    nav .brand {
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333333;
+      margin-left: 20px;
+      font-size: 0.95rem;
+    }
+    header {
+      background: linear-gradient(180deg, #EDE6D6, #F7F5F0);
+      padding: 100px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3.2rem;
+      margin-bottom: 15px;
+    }
+    header p {
+      font-size: 1.25rem;
+      max-width: 650px;
+      margin: 0 auto 35px;
+    }
+    .cta {
+      background: #A8BFA1;
+      color: white;
+      padding: 16px 36px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-block;
+    }
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section.alt {
+      background: #EDE6D6;
+      border-radius: 40px;
+    }
+    h2 {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 30px;
+    }
+    .intro {
+      text-align: center;
+      max-width: 750px;
+      margin: 0 auto 60px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 35px;
+    }
+    .card {
+      background: white;
+      border-radius: 30px;
+      padding: 35px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+    }
+    .card h3 {
+      margin-top: 0;
+    }
+    .examples {
+      font-style: italic;
+      color: #555;
+      margin-top: 10px;
+    }
+    .socials {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+    }
+    .socials a {
+      text-decoration: none;
+      color: #333333;
+      font-weight: 600;
+    }
+    footer {
+      background: #333333;
+      color: #F7F5F0;
+      text-align: center;
+      padding: 50px 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="brand">SIMPLÉA</div>
+  <div>
+    <a href="#about">À propos</a>
+    <a href="#conseils">Conseils</a>
+    <a href="#offres">Offres</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header>
+  <h1>SIMPLÉA</h1>
+  <p>Le bien-être complet, version simple et réaliste.<br>Pour les personnes débordées qui veulent se sentir mieux, sans effort.</p>
+  <a href="#offres" class="cta">Commencer simplement</a>
+</header>
+
+<section id="about">
+  <h2>Une autre façon de prendre soin de soi</h2>
+  <p class="intro">Je suis Solène, maman de 3 enfants et créatrice de contenus bien-être. SIMPLÉA est né d’une vraie vie chargée : peu de temps, beaucoup de responsabilités, et pourtant l’envie profonde de se sentir bien dans son corps et dans sa tête.</p>
+  <p class="intro">Ici, pas de routines irréalistes. Juste des pratiques simples, accessibles et applicables en 5 à 10 minutes par jour.</p>
+</section>
+
+<section id="conseils" class="alt">
+  <h2>Le bien-être, concrètement</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🌿 Respiration & calme</h3>
+      <p>Exercices simples pour apaiser le mental rapidement.</p>
+      <p class="examples">Ex : 1 minute pour calmer une montée de stress.</p>
+    </div>
+    <div class="card">
+      <h3>⚡ Énergie au quotidien</h3>
+      <p>Rituels express pour retrouver vitalité et clarté.</p>
+      <p class="examples">Ex : routine matin 5 minutes, sans matériel.</p>
+    </div>
+    <div class="card">
+      <h3>🧠 Mindset doux</h3>
+      <p>Changer ses habitudes sans culpabilité.</p>
+      <p class="examples">Ex : apprendre à faire moins mais mieux.</p>
+    </div>
+  </div>
+</section>
+
+<section id="offres">
+  <h2>Ressources & offres</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>📘 Ebook – Routine 10 minutes</h3>
+      <p>Un guide simple et rassurant pour intégrer le bien-être dans une vie bien remplie.</p>
+      <a href="#contact" class="cta">Découvrir</a>
+    </div>
+    <div class="card">
+      <h3>🤝 Partenariats & affiliation</h3>
+      <p>Produits et outils bien-être testés, utiles et alignés avec SIMPLÉA.</p>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="alt">
+  <h2>Portfolio UGC</h2>
+  <p class="intro">Je crée des contenus authentiques, naturels et performants pour TikTok & Instagram : routines filmées, démonstrations produits, storytelling doux.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>🎥 Vidéos UGC</h3>
+      <p>Formats courts (15–45s) optimisés pour les réseaux sociaux.</p>
+    </div>
+    <div class="card">
+      <h3>📸 Photos lifestyle</h3>
+      <p>Images douces, naturelles, cohérentes avec l’univers bien-être.</p>
+    </div>
+    <div class="card">
+      <h3>✍️ Scripts & storytelling</h3>
+      <p>Un message humain, crédible et aligné avec votre marque.</p>
+    </div>
+  </div>
+</section>
+
+<section class="socials">
+  <a href="https://www.instagram.com/mme.k39" target="_blank">Instagram @MME.K39</a>
+  <a href="https://www.tiktok.com/@mme.k39" target="_blank">TikTok @mme.k39</a>
+</section>
+
+<section id="contact">
+  <h2>Contact & collaborations</h2>
+  <p class="intro">Pour toute collaboration, partenariat, affiliation ou projet UGC :</p>
+  <p class="intro"><strong>📩 Email :</strong> kassesolene@gmail.com</p>
+</section>
+
+<footer>
+  <p>© SIMPLÉA — Bien-être simple & réaliste</p>
+  <p>Créé avec douceur et intention</p>
+</footer>
+
+</body>
+</html>
